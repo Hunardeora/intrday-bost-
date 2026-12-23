@@ -1,0 +1,6 @@
+streamlit>=1.40
+yfinance
+pandas
+numpy
+requests
+pytz
